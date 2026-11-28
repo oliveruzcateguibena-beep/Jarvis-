@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <radialGradient id="jarvisBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f2942"/>
+      <stop offset="65%" stop-color="#051024"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="256" height="256" rx="56" fill="url(#jarvisBg)"/>
+
+  <!-- Outer rotating HUD ring -->
+  <g transform-origin="128 128">
+    <animateTransform attributeName="transform" type="rotate" from="0 128 128" to="360 128 128" dur="8s" repeatCount="indefinite"/>
+    <circle cx="128" cy="128" r="96" stroke="#22d3ee" stroke-width="5" stroke-dasharray="34 14 14 14" stroke-linecap="round" opacity="0.88"/>
+    <circle cx="128" cy="32" r="5" fill="#67e8f9"/>
+    <circle cx="128" cy="224" r="5" fill="#67e8f9"/>
+  </g>
+
+  <!-- Counter-rotating segmented coils -->
+  <g transform-origin="128 128">
+    <animateTransform attributeName="transform" type="rotate" from="360 128 128" to="0 128 128" dur="5.5s" repeatCount="indefinite"/>
+    <circle cx="128" cy="128" r="72" stroke="#38bdf8" stroke-width="8" stroke-dasharray="18 10" opacity="0.92"/>
+    <circle cx="128" cy="128" r="52" stroke="#a5f3fc" stroke-width="3" stroke-dasharray="10 8" opacity="0.85"/>
+  </g>
+
+  <!-- Pulsing Arc Reactor Plasma Core -->
+  <circle cx="128" cy="128" r="44" fill="url(#coreGlow)">
+    <animate attributeName="r" values="36;48;36" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="128" cy="128" r="26" fill="#22d3ee" stroke="#ecfeff" stroke-width="3">
+    <animate attributeName="r" values="24;28;24" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="128" cy="128" r="12" fill="#ffffff"/>
+</svg>

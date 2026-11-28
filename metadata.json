@@ -1,0 +1,9 @@
+{
+  "name": "NovaVoice AI Phone Assistant",
+  "description": "Asistente de inteligencia artificial para teléfono en tiempo real con biometría vocal única de primer uso, ventana flotante redimensionable y marco de permisos granular seguro para llamadas, contactos y calendario.",
+  "requestFramePermissions": [
+    "CAMERA",
+    "MICROPHONE"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
